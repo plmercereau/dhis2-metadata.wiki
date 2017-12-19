@@ -22,7 +22,8 @@ curl command should be enough
 ### a. Create a branch on the local metadata repository
 ### b. Modify the metadata from the local DHIS2 UI
 ### c. Pull the Metadata from DHIS2 to the local metadata repository
-curl or wget command should be enough
+curl -i -u admin:district -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://localhost:8085/api/metadata > metadata.json
+
 ### d. Git commit
 
 ## 3. Merge the local changes into the development branch of the central metadata repository
