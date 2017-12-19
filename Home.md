@@ -1,4 +1,5 @@
 # Guidelines for working on the OCB MINOS DHIS2 metadata
+TODO: https://docs.dhis2.org/master/en/developer/html/webapi_metadata_versioning.html
 ## 0. Definitions
 local, dev, staging, preprod, prod environment
 the pipeline
