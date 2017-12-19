@@ -31,7 +31,7 @@ http://jsoneditoronline.org/
 ### b. Modify the metadata from the local DHIS2 UI
 ### c. Pull the Metadata from DHIS2 to the local metadata repository
 ```sh
-curl -i -u admin:district -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://localhost:8085/api/metadata > metadata.json
+curl -u admin:district -O http://localhost:8085/api/metadata.json
 ```
 
 ### d. Git commit
