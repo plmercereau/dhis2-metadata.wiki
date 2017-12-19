@@ -16,13 +16,17 @@
 #### Create folder
 #### Git clone
 #### Push metadata to the local DHIS2 instance
+```sh
 curl command should be enough
+```
 
 ## 2. How to work on the local metadata
 ### a. Create a branch on the local metadata repository
 ### b. Modify the metadata from the local DHIS2 UI
 ### c. Pull the Metadata from DHIS2 to the local metadata repository
+```sh
 curl -i -u admin:district -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://localhost:8085/api/metadata > metadata.json
+```
 
 ### d. Git commit
 
