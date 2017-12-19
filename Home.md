@@ -1,6 +1,9 @@
 # Guidelines for working on the OCB MINOS DHIS2 metadata
+## 0. Definitions
+local, dev, staging, preprod, prod environment
+the pipeline
 
-## 1. Installation of a local DHIS2 instance
+## 1. Installation of a local DHIS2 environment
 ### a. Installation of Docker
 #### On Windows
 #### On Mac
@@ -19,6 +22,9 @@
 ```sh
 curl command should be enough
 ```
+### d. Installation of the JSON Editor 
+(not for edit as the changes won't be reflected either on the local instance or on the development instance
+http://jsoneditoronline.org/
 
 ## 2. How to work on the local metadata
 ### a. Create a branch on the local metadata repository
